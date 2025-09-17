@@ -1,0 +1,79 @@
+[2025-09-16 22:59:57][INFO]Application started
+[2025-09-16 23:10:43][INFO]Application started
+[2025-09-16 23:11:43][INFO]Application started
+[2025-09-16 23:31:00][INFO]Application started
+[2025-09-16 23:31:59][INFO]Application started
+[2025-09-16 23:43:34][INFO]Application started
+[2025-09-16 23:46:57][INFO]Application started
+[2025-09-16 23:47:19][INFO]Application started
+[2025-09-17 00:05:04][INFO]Application started
+[2025-09-17 00:11:22][INFO]Application started
+[2025-09-17 00:19:36][INFO]Application started
+[2025-09-17 00:20:53][INFO]Application started
+[2025-09-17 00:21:51][INFO]Application started
+[2025-09-17 00:25:31][INFO]Application started
+[2025-09-17 00:30:10][INFO]Application started
+[2025-09-17 00:55:10][INFO]Application started
+[2025-09-17 01:01:11][INFO]Application started
+[2025-09-17 01:04:44][INFO]Application started
+[2025-09-17 01:05:32][INFO]Application started
+[2025-09-17 01:08:27][INFO]Application started
+[2025-09-17 01:11:17][INFO]Application started
+[2025-09-17 01:12:57][INFO]Application started
+[2025-09-17 01:18:25][INFO]Application started
+[2025-09-17 01:21:09][INFO]Application started
+[2025-09-17 01:26:53][INFO]Application started
+[2025-09-17 01:32:57][INFO]Application started
+[2025-09-17 01:35:25][INFO]Application started
+[2025-09-17 09:27:19][INFO]Application started
+[2025-09-17 09:28:29][INFO]student9821001logged in successfuly
+[2025-09-17 09:29:33][INFO]shopping cart confirmed
+[2025-09-17 09:45:36][INFO]Application started
+[2025-09-17 09:45:36][ERROR]Cannot open CSV: config\studentsCsvFile.csv
+[2025-09-17 09:45:36][WARNING]No students found in CSV, creating default student
+[2025-09-17 09:47:16][WARNING]Failed login attempt for student ID: 4022604305
+[2025-09-17 09:47:41][INFO]Application started
+[2025-09-17 09:47:41][ERROR]Cannot open CSV: config\studentsCsvFile.csv
+[2025-09-17 09:47:41][WARNING]No students found in CSV, creating default student
+[2025-09-17 09:56:27][INFO]Application started
+[2025-09-17 09:56:27][ERROR]Cannot open CSV: config\studentsCsvFile.csv
+[2025-09-17 09:56:27][WARNING]No students found in CSV, creating default student
+[2025-09-17 10:20:00][INFO]Application started
+[2025-09-17 10:20:43][INFO]Application started
+[2025-09-17 10:20:43][ERROR]Cannot open CSV: config\studentsCsvFile.csv
+[2025-09-17 10:20:43][WARNING]No students found in CSV, creating default student
+[2025-09-17 10:26:00][INFO]Application started
+[2025-09-17 10:26:00][ERROR]CSV file not found at: config\studentsCsvFile.csv
+[2025-09-17 10:26:00][ERROR]Cannot open CSV: config\studentsCsvFile.csv
+[2025-09-17 10:26:00][WARNING]No students found in CSV, creating default student
+[2025-09-17 10:31:54][INFO]Application started
+[2025-09-17 10:34:51][INFO]Application started
+[2025-09-17 10:40:56][INFO]Application started
+[2025-09-17 10:41:36][INFO]Loaded 500 students from CSV
+[2025-09-17 10:42:16][INFO]Loaded 500 students from CSV
+[2025-09-17 10:43:36][WARNING]Failed login attempt for student ID: 4022604305
+[2025-09-17 10:55:46][INFO]Application started
+[2025-09-17 10:56:23][INFO]Loaded 500 students from CSV
+[2025-09-17 10:58:30][WARNING]Failed login attempt for student ID: 4024828179
+[2025-09-17 11:01:01][INFO]Application started
+[2025-09-17 11:01:57][INFO]Loaded 500 students from CSV
+[2025-09-17 11:02:43][INFO]student4024828179logged in successfuly
+[2025-09-17 11:04:31][INFO]shopping cart confirmed
+[2025-09-17 11:05:48][INFO]Application started
+[2025-09-17 11:06:43][INFO]Loaded 500 students from CSV
+[2025-09-17 11:09:02][INFO]Application started
+[2025-09-17 11:09:58][INFO]Loaded 500 students from CSV
+[2025-09-17 11:10:36][INFO]student4014163323logged in successfuly
+[2025-09-17 11:11:34][INFO]Application started
+[2025-09-17 11:12:29][INFO]Loaded 500 students from CSV
+[2025-09-17 11:13:27][INFO]student4024828179logged in successfuly
+[2025-09-17 11:15:16][INFO]Reservation confirmed for student 4024828179, Meal: Breakfast Combo
+[2025-09-17 11:15:16][INFO]shopping cart confirmed
+[2025-09-17 12:10:15][INFO]Application started
+[2025-09-17 12:11:42][INFO]Loaded 500 students from CSV
+[2025-09-17 12:13:11][INFO]Application started
+[2025-09-17 12:14:07][INFO]Loaded 500 students from CSV
+[2025-09-17 12:16:49][INFO]student4017104712logged in successfuly
+[2025-09-17 12:20:57][INFO]Reservation confirmed for student 4017104712, Meal: Breakfast Combo
+[2025-09-17 12:20:57][INFO]shopping cart confirmed
+[2025-09-17 12:21:06][INFO]shopping cart confirmed

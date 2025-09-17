@@ -1,0 +1,8 @@
+[
+{
+  "directory": "C:/Users/SabzRayaneh/Desktop/Feeding reservation/build",
+  "command": "C:\\msys64\\ucrt64\\bin\\g++.exe  @CMakeFiles/test_hashing.dir/includes_CXX.rsp -g -std=gnu++17 -o CMakeFiles\\test_hashing.dir\\main.cpp.obj -c \"C:\\Users\\SabzRayaneh\\Desktop\\Feeding reservation\\main.cpp\"",
+  "file": "C:/Users/SabzRayaneh/Desktop/Feeding reservation/main.cpp",
+  "output": "CMakeFiles/test_hashing.dir/main.cpp.obj"
+}
+]

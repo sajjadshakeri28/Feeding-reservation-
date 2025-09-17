@@ -1,0 +1,52 @@
+{
+    "version": "2.0.0",
+    "tasks": [
+        {
+            "type": "cppbuild",
+            "label": "Build Feeding Reservation",
+            "command": "C:\\msys64\\ucrt64\\bin\\g++.exe",
+            "args": [
+                "-fdiagnostics-color=always",
+                "-g",
+                "${fileDirname}\\main.cpp",
+                "-o",
+                "${fileDirname}\\main.exe",
+                "-Lc:\\Users\\SabzRayaneh\\Desktop\\Feeding reservation",
+                "-lbcrypt"
+            ],
+            "options": {
+                "cwd": "${fileDirname}"
+            },
+            "problemMatcher": [
+                "$gcc"
+            ],
+            "group": "build",
+            "detail": "Task to build Feeding Reservation with bcrypt library"
+        },
+        {
+            "label": "Run Feeding Reservation",
+            "type": "shell",
+            "command": "cmd",
+            "args": [
+                "/c",
+                "start",
+                "cmd",
+                "/k",
+                "chcp 65001 >nul && \"${fileDirname}\\main.exe\""
+            ],
+            "problemMatcher": []
+        },
+        {
+            "label": "Build and Run Feeding Reservation",
+            "dependsOn": [
+                "Build Feeding Reservation",
+                "Run Feeding Reservation"
+            ],
+            "dependsOrder": "sequence",
+            "group": {
+                "kind": "build",
+                "isDefault": true
+            }
+        }
+    ]
+}
